@@ -15,7 +15,7 @@ from transformers import (
 # CONFIG
 # ============================================================
 
-model_id = "utter-project/EuroVLM-9B-Preview"
+MODEL_ID = "utter-project/EuroVLM-9B-Preview"
 
 DATA_DIR = "datasets"
 
