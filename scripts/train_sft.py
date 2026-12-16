@@ -21,7 +21,7 @@ from transformers import (
 # "google/gemma-3-27b-it"
 # "GaMS-Beta/SVILA-1-4B"
 # "GaMS-Beta/SVILA-1-12B"
-model_id = "google/gemma-3-27b-it"
+MODEL_ID = "google/gemma-3-27b-it"
 
 DATA_DIR = "datasets"
 
